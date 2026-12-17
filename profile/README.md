@@ -1,5 +1,5 @@
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1/marks/labs-mark.svg" width="56" height="56" alt="Proddyt Labs">
+  <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1.3.0/marks/labs-mark.svg" width="56" height="56" alt="Proddyt Labs">
 </p>
 
 ## Proddyt Labs
@@ -34,8 +34,8 @@ Suíte de apps desktop de criação e escritório: forks dos [Crafting Apps (Art
 | <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1/marks/apps/wordcraft.png" width="28" alt=""> | Studio Word | Texto | [word-labs](https://github.com/Proddyt-Labs/word-labs) |
 | <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1/marks/apps/gridcraft.png" width="28" alt=""> | Studio Grid | Planilha | [grid-labs](https://github.com/Proddyt-Labs/grid-labs) |
 | <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1/marks/apps/deckcraft.png" width="28" alt=""> | Studio Deck | Slides | [deck-labs](https://github.com/Proddyt-Labs/deck-labs) |
-| <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1/marks/labs-mark.svg" width="28" alt=""> | Studio Mail | E-mail, agenda e contatos (alpha) | [mail-labs](https://github.com/Proddyt-Labs/mail-labs) |
-| <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1/marks/labs-mark.svg" width="28" alt=""> | Studio Anything | Explorar e recriar software | [anything-labs](https://github.com/Proddyt-Labs/anything-labs) |
+| <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1.3.0/marks/labs-mark.svg" width="28" alt=""> | Studio Mail | E-mail, agenda e contatos (alpha) | [mail-labs](https://github.com/Proddyt-Labs/mail-labs) |
+| <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1.3.0/marks/labs-mark.svg" width="28" alt=""> | Studio Anything | Explorar e recriar software | [anything-labs](https://github.com/Proddyt-Labs/anything-labs) |
 | <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1/marks/apps/cadcraft.png" width="28" alt=""> | Studio CAD | CAD (em breve) | — |
 | <img src="https://cdn.jsdelivr.net/gh/Proddyt-Labs/brand@1/marks/apps/soundcraft.png" width="28" alt=""> | Studio Sound | Áudio (em breve) | — |
 
