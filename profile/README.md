@@ -4,7 +4,15 @@
 
 ## Proddyt Labs
 
-Homelab e laboratório de projetos do [Proddy-0](https://github.com/Proddy-0) · [proddyt.com](https://proddyt.com) · [marca](https://proddyt-labs.github.io/brand/)
+Laboratório de projetos do [Proddy-0](https://github.com/Proddy-0): apps desktop open-source, ferramentas próprias e um homelab self-hosted onde tudo roda.
+
+[proddyt.com](https://proddyt.com) · [marca](https://proddyt-labs.github.io/brand/) · [downloads](https://switch.proddyt.com)
+
+**O que tem aqui**
+
+- **Proddyt Studio**: suíte de apps desktop de criação e escritório em Rust (abaixo).
+- **Homelab**: serviços self-hosted (Docker, Postgres, WireGuard), bots, dashboards e automações. Repos privados.
+- **Marca e site**: [`brand`](https://github.com/Proddyt-Labs/brand) (tokens, CSS base e marcas) e [`switch-site`](https://github.com/Proddyt-Labs/switch-site).
 
 ### Proddyt Studio
 
